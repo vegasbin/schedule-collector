@@ -325,11 +325,11 @@
     "since": "2026-12-16T16:43:11.724Z"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-16T19:31:35.121Z"
+    "status": "failed",
+    "ok": false,
+    "code": null,
+    "message": "fact отсутствует",
+    "at": "2026-12-16T19:47:21.243Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
