@@ -642,8 +642,8 @@
     "status": "failed",
     "ok": false,
     "code": null,
-    "message": "page.goto: Timeout 45000ms exceeded.",
-    "at": "2026-12-16T21:27:03.005Z"
+    "message": "fact отсутствует",
+    "at": "2026-12-16T21:31:06.932Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
