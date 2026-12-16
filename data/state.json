@@ -328,8 +328,8 @@
     "status": "failed",
     "ok": false,
     "code": null,
-    "message": "page.goto: Timeout 45000ms exceeded.",
-    "at": "2026-12-16T20:08:29.898Z"
+    "message": "fact отсутствует",
+    "at": "2026-12-16T20:11:34.886Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
