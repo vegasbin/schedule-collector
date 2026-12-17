@@ -639,11 +639,11 @@
     "since": "2026-12-17T19:34:04.902Z"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-17T20:52:48.894Z"
+    "status": "failed",
+    "ok": false,
+    "code": null,
+    "message": "fact отсутствует",
+    "at": "2026-12-17T20:56:36.437Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
