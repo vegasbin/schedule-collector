@@ -325,11 +325,11 @@
     "since": "2026-12-23T09:16:07.657Z"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-29T14:46:58.340Z"
+    "status": "failed",
+    "ok": false,
+    "code": null,
+    "message": "страница графика: HTTP 403",
+    "at": "2026-12-29T18:06:57.817Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
